@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  /* Clean Minimalism Theme Palette */
+  --color-brand-cream: #FDFBF7; /* Clean Off-white Warm Screen */
+  --color-brand-tan: #F7F3ED; /* Soft minimalist beige alternate */
+  --color-brand-clay: #8DA399; /* Clean Sage Premium Accent */
+  --color-brand-terracotta: #8DA399; /* Single refined accent color theme */
+  --color-brand-sage: #8DA399; /* Beautiful light sage-green */
+  --color-brand-sage-light: #F2EDE4; /* Extremely soft warm border/background contrast */
+  --color-brand-sage-dark: #2C3333; /* Sophisticated deep slate-charcoal */
+  --color-brand-ocean: #2C3333; /* Clean deep layout contrasting tone */
+  --color-brand-ocean-light: #F2EDE4; /* Clean linen light accent */
+  --color-brand-charcoal: #2C3333; /* Clean rich typography color */
+}
+
+/* Base style overrides */
+body {
+  background-color: var(--color-brand-cream);
+  color: var(--color-brand-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for premium touch */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: #E4DFD5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4BFB5;
+}

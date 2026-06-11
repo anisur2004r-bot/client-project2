@@ -1,0 +1,6 @@
+{
+  "name": "Kids Learning Printable Bundle",
+  "description": "Premium modern landing page for a comprehensive digital educational bundle featuring 950+ printable worksheets for ages 3-6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
